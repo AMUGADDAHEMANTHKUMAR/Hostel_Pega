@@ -1,0 +1,22 @@
+Manifest-Version: 1.0
+Pega-Codeset-Patch: 
+Engine-Version: 08-07-01
+Pega-Codeset-Version: 06-01-01
+ArtifactName: HostelBo
+Synchronizable: false
+ArtifactVersion: 20250907.110314
+Type: Product
+Product-Creation-Date: 2025-Sep-07 00:00:00
+Version: 20250907.110314
+PRPC-Engine: 8.7.0 PRPC-8.7.0-163 ()
+Operator: dev@implHostel.com
+ArtifactType: product
+Pega-Archive-Type: ApplicationBundle
+Name: HostelBo
+Archive-Type: PegaArchive
+Export-Date: 2025-Sep-07 20:33:43
+Pega-Codeset-Name: Customer
+Instance-Count: 2264
+
+Name: FileMetadata
+

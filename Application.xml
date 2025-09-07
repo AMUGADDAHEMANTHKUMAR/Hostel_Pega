@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<application name="HostelBo 20250907.110314" description="" >
+	<parfile name="Hostel_pega_dbconfig.jar" order="1" dbconfig="true" />
+	<sarfile name="Hostel_pega_schema.jar" order="2"/>
+	<parfile name="Hostel_pega_rules.jar" order="3"/>
+</application>
